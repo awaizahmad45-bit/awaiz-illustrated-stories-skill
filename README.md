@@ -1,5 +1,7 @@
 # Awaiz | Illustrated Stories Skill
 
+![Awaiz Illustrated Stories](cover.jpg)
+
 A skill for Awaiz-style illustrated narrative Shorts and videos — from unusual true-story ideas, Hindi or English scripts and uploaded narration to timed storyboards, expressive character animation, previews, MP4 rendering, mobile covers and YouTube SEO.
 
 Understands Hinglish requests such as "10 topics do", "hook change karo" and "scene 4 badlo".
